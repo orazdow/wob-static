@@ -19,7 +19,10 @@ async function prebuildSite() {
     await buildRoutes('src/site');
 }
 
-export default {
+export default (args) => {
+    const port = Number(args.port || 3000);
+    delete args.port;
+    return {
     input: 'src/index.jsx',
     output: { dir: 'dist', entryFileNames: 'bundle.js', format: 'es' },
     plugins: [
@@ -51,7 +54,9 @@ export default {
             exclude: 'node_modules/**',
             plugins: ['@solidjs/babel-plugin'],
         }),
-        watching && serve({ contentBase: 'dist', historyApiFallback: '/404.html', port: 3000 }),
+        watching && serve(
+            { contentBase: 'dist', historyApiFallback: '/404.html', port, open: true }),
         watching && livereload('dist'),
     ],
+    };
 };
