@@ -29,6 +29,7 @@ export default {
                 await prebuildSite();
                 mkdirSync('dist', { recursive: true });
                 copyFileSync('index.html', 'dist/index.html');
+                copyFileSync('index.html', 'dist/404.html');
                 cpSync('src/img', 'dist/img', { recursive: true });
                 this.addWatchFile('index.html');
 
@@ -50,7 +51,7 @@ export default {
             exclude: 'node_modules/**',
             plugins: ['@solidjs/babel-plugin'],
         }),
-        watching && serve({ contentBase: 'dist', historyApiFallback: true, port: 3000 }),
+        watching && serve({ contentBase: 'dist', historyApiFallback: '/404.html', port: 3000 }),
         watching && livereload('dist'),
     ],
 };

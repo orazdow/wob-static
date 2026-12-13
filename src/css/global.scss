@@ -55,7 +55,7 @@ body{
 	margin-right: 31%;
 	padding: 21px;
 	// margin-top: 36px;
-    margin-top: 33px;
+    margin-top: 36px;
 }
 
 .main-template .markdown-content p{
@@ -230,6 +230,24 @@ li.post-max{
 }
 .post-min:hover{
     cursor: pointer;
+}
+
+.post-card{
+    display: block;
+}
+
+.post-toggle{
+    border: 0;
+    padding: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.post-toggle:hover{
+    text-decoration: underline;
 }
 
 h1,h2,h3,h4,h5,h6 {
