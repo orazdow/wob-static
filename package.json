@@ -1,0 +1,35 @@
+{
+  "name": "wob-static-solid3",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "serve": "rollup -c -w"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.19",
+    "@mdx-js/rollup": "^3.1.1",
+    "@rollup/plugin-babel": "^7.2.1",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@solidjs/babel-plugin": "2.0.4",
+    "directory-tree": "^4.4.0",
+    "rehype-wrap": "^1.1.0",
+    "remark-gfm": "^4.0.1",
+    "rollup": "^4.70.2",
+    "rollup-plugin-livereload": "^2.0.5",
+    "rollup-plugin-serve": "^3.0.0",
+    "sass": "^1.109.0"
+  },
+  "dependencies": {
+    "@solidjs/h": "2.0.3",
+    "@solidjs/router": "2.0.1",
+    "@solidjs/web": "2.0.5",
+    "solid-js": "2.0.5"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true
+  }
+}
