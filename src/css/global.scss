@@ -4,7 +4,13 @@ $bkcolor: #fff;
 $pre-bkcolor: #f9f9f9;
 // $bkcolor: #fafafa;
 
+// Gently enlarge the laptop layout on wider screens.
+html{
+    font-size: clamp(1rem, .82vw, 1.375rem);
+}
+
 body{
+	margin: .5rem;
 	background-color:$bkcolor;
 	line-height: 1.5;
 	color: #000;
@@ -44,8 +50,8 @@ body{
 	padding: 0em;
     margin-left: 0em;
     margin-right: 0em;
-    border-bottom: 1px dotted black;
-    padding: 5px;
+    border-bottom: .0625rem dotted black;
+    padding: .3125rem;
 }
 
 .main-template{
@@ -53,9 +59,9 @@ body{
 	max-width: 50%;
 	margin-left: 28.5%;
 	margin-right: 31%;
-	padding: 21px;
+	padding: 1.3125rem;
 	// margin-top: 36px;
-    margin-top: 36px;
+    margin-top: 2.25rem;
 }
 
 .main-template .markdown-content p{
@@ -114,7 +120,7 @@ li .markdown-content{
 }
 
 .menu a{
-	margin-right: 27px;
+	margin-right: 1.6875rem;
 	color: #505050;
 	display: inline-block;
 }
@@ -123,21 +129,21 @@ li .markdown-content{
 }
 
 .gh-logo{
-    background-size: 22px 22px;
+    background-size: 1.375rem 1.375rem;
     margin: 0px;
-    width: 22px;
-    height: 22px;
+    width: 1.375rem;
+    height: 1.375rem;
   	content: url(#{$imgpath}/github.svg);
 }
 
 .menu-title{
 	font-weight: 700;
-	font-size: 24px;
+	font-size: 1.5rem;
 }
 
 .menu-sub{
 	font-weight: 400;
-	font-size: 18px;
+	font-size: 1.125rem;
 }
 
 .menu-sel{
@@ -146,11 +152,11 @@ li .markdown-content{
 
 .sidemenu{
 	float: left;
-	padding-left:8px;
-	padding-top:8px;
+	padding-left:.5rem;
+	padding-top:.5rem;
 }
 .sidemenu > li{
-	width: 20px;
+	width: 1.25rem;
 }
 
 a{
@@ -187,7 +193,7 @@ li.post-min:first-child{
 }
 
 li.post-max{
-    padding: 5px;
+    padding: .3125rem;
 }
 
 .min{
@@ -196,37 +202,37 @@ li.post-max{
 
 .min.heading{
     margin: 0px;
-    margin-bottom: 3px;
+    margin-bottom: .1875rem;
 }
 .min.link{
 
 }
 .min.desc{
     margin: 0px;
-    margin-top: 3px;
+    margin-top: .1875rem;
     color: #505050;
 }
 .min.date{
     margin: 0px;
-    margin-top: 3px;
+    margin-top: .1875rem;
     color: #505050;
 }
 
 /* min post card styling */
 .post{ 
     border-bottom: .05em dotted black;
-    margin-bottom: 10px;
-    padding: 10px;
+    margin-bottom: .625rem;
+    padding: .625rem;
 }
 
 .post-min{
-    padding-bottom: 5px;
-    padding-top: 5px;
+    padding-bottom: .3125rem;
+    padding-top: .3125rem;
     /*margin: 7px;*/ 
 }
 .post-min-static{
-    padding-bottom: 5px;
-    padding-top: 5px;
+    padding-bottom: .3125rem;
+    padding-top: .3125rem;
 }
 .post-min:hover{
     cursor: pointer;
