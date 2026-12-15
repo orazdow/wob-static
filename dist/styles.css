@@ -119,7 +119,7 @@ body {
 .main-template {
   box-sizing: border-box;
   width: 36%;
-  margin-left: 28.5%;
+  margin-left: 29%;
   margin-top: 3rem;
   padding: 0 1.3125rem 1.3125rem;
 }
@@ -386,7 +386,7 @@ dd {
 }
 
 .home-page .markdown-content {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   padding: 0.3125em 0.3em;
   padding-bottom: 1.3125em;
 }
