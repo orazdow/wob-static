@@ -1,8 +1,7 @@
 $imgpath: "./img";
-$bkcolor: #fff;
-// $bkcolor: #576c82;
+// $bkcolor: #fff;
+$bkcolor: #dddddd;
 $pre-bkcolor: #f9f9f9;
-$border-dot-pitch: 0.1rem;
 // $bkcolor: #fafafa;
 
 // Whole menu/content column.
@@ -10,6 +9,7 @@ $site-top: 3rem;
 $site-left: 28.5%;
 $site-width: 36%;
 $menu-size: .97rem;
+$border-dot-pitch: 0.1rem;
 
 // Homepage card.
 $menu-content-gap: 4.8rem;
@@ -35,31 +35,6 @@ $list-top-padding: 0em;
 // $home-blurb-gap: .5em;
 // $home-date-gap: 1em;
 
-// Uncomment ONE alternative below to override the current settings.
-
-// // Version 1: narrower column, smaller menu gap, tighter card spacing.
-// // Whole menu/content column.
-// $site-top: 3rem;
-// $site-left: 28.5%;
-// $site-width: 34%;
-// // Homepage card.
-// $menu-content-gap: 2.8rem;
-// $home-content-size: 1rem;
-// $home-heading-gap: .75em;
-// $home-blurb-gap: .35em;
-// $home-date-gap: .75em;
-
-// // Version 2: wider column, lower on the page, slightly larger card text.
-// // Whole menu/content column.
-// $site-top: 4.5rem;
-// $site-left: 26%;
-// $site-width: 44%;
-// // Homepage card.
-// $menu-content-gap: 3.5rem;
-// $home-content-size: 1.1rem;
-// $home-heading-gap: 1.1em;
-// $home-blurb-gap: .65em;
-// $home-date-gap: 1.25em;
 
 // Gently enlarge the laptop layout on wider screens.
 html{
@@ -74,6 +49,101 @@ body{
 	font-family: Helvetica,Arial,sans-serif;
 	// max-width: 98vw;
 }
+
+// ASCII cube animation.
+.anim pre{
+    font-size:16px;
+    color: #515151;
+}
+
+.anim{
+    width: 80px;
+    position: absolute;
+    z-index: -1;    
+}
+
+#anim{
+    /*left: 6%;*/
+}
+
+#anim_r{
+    left: 76%;
+    transform: translateX(-100%);
+}
+
+@media
+only screen and (-webkit-min-device-pixel-ratio: 1.25)      and (min-width: 700px)  and (max-width: 2000px),
+only screen and (   min--moz-device-pixel-ratio: 1.25)      and (min-width: 700px)  and (max-width: 2000px),
+only screen and (     -o-min-device-pixel-ratio: 1.25/1)    and (min-width: 700px)  and (max-width: 2000px),
+only screen and (        min-device-pixel-ratio: 1.25)      and (min-width: 700px)  and (max-width: 2000px){
+.anim pre{
+        font-size:12px;
+        color: #515151;
+    }
+
+#anim_r pre{
+        left: 76%;
+
+    }
+
+#anim_r{
+        transform: translateX(-100%);
+    }
+}
+
+@media
+only screen and (-webkit-min-device-pixel-ratio: 1.5)      and (min-width: 700px)  and (max-width: 2000px),
+only screen and (   min--moz-device-pixel-ratio: 1.5)      and (min-width: 700px)  and (max-width: 2000px),
+only screen and (     -o-min-device-pixel-ratio: 1.5/1)    and (min-width: 700px)  and (max-width: 2000px),
+only screen and (        min-device-pixel-ratio: 1.5)      and (min-width: 700px)  and (max-width: 2000px){
+.anim pre{
+        font-size:11px;
+        color: #515151;
+    }
+
+#anim_r pre{
+        left: 76%;
+
+    }
+
+#anim_r{
+        transform: translateX(-100%);
+    }
+}
+
+@media screen and (max-width: 700px) {
+.anim pre{
+        font-size: 12px;
+        color: #515151;
+    }
+
+#anim_r{
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 400px) {
+.anim pre{
+        font-size: 11px;
+        color: #515151;
+    }
+
+#anim_r{
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 360px) {
+.anim pre{
+        font-size: 9px;
+        color: #515151;
+    }
+
+#anim_r{
+        visibility: hidden;
+    }
+}
+
 .main-view{
 	z-index: 1;	
 	display: inline-block;
