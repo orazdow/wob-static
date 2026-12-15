@@ -1,4 +1,5 @@
 import Menu from './menu.jsx';
+import { useLocation } from '@solidjs/router';
 
 
 const links = [
@@ -9,8 +10,9 @@ const links = [
 ];
 
 export default function Home(props){
+	const location = useLocation();
 	return(
-		<div class="main-template">
+		<div class={location.pathname === '/' ? 'main-template home-page' : 'main-template'}>
 
 			<Menu links={links} l="[" r="]"/>
 

@@ -2,7 +2,64 @@ $imgpath: "./img";
 $bkcolor: #fff;
 // $bkcolor: #576c82;
 $pre-bkcolor: #f9f9f9;
+$border-dot-pitch: 0.1rem;
 // $bkcolor: #fafafa;
+
+// Whole menu/content column.
+$site-top: 3rem;
+$site-left: 28.5%;
+$site-width: 36%;
+$menu-size: .97rem;
+
+// Homepage card.
+$menu-content-gap: 4.8rem;
+$home-content-size: .9rem;
+$home-heading-gap: 1em;
+$home-blurb-gap: .5em;
+$home-date-gap: 1em;
+$content-bottom-padding: 1.3125em;
+$content-inset-padding: .3em;
+$list-inset-padding: .4rem;
+$list-content-size: 1rem;
+$list-top-padding: 0em;
+
+// // Whole menu/content column.
+// $site-top: 3.5625rem;
+// $site-left: 28.5%;
+// $site-width: 40.5%;
+
+// // Homepage card.
+// $menu-content-gap: 4.1rem;
+// $home-content-size: 1rem;
+// $home-heading-gap: 1em;
+// $home-blurb-gap: .5em;
+// $home-date-gap: 1em;
+
+// Uncomment ONE alternative below to override the current settings.
+
+// // Version 1: narrower column, smaller menu gap, tighter card spacing.
+// // Whole menu/content column.
+// $site-top: 3rem;
+// $site-left: 28.5%;
+// $site-width: 34%;
+// // Homepage card.
+// $menu-content-gap: 2.8rem;
+// $home-content-size: 1rem;
+// $home-heading-gap: .75em;
+// $home-blurb-gap: .35em;
+// $home-date-gap: .75em;
+
+// // Version 2: wider column, lower on the page, slightly larger card text.
+// // Whole menu/content column.
+// $site-top: 4.5rem;
+// $site-left: 26%;
+// $site-width: 44%;
+// // Homepage card.
+// $menu-content-gap: 3.5rem;
+// $home-content-size: 1.1rem;
+// $home-heading-gap: 1.1em;
+// $home-blurb-gap: .65em;
+// $home-date-gap: 1.25em;
 
 // Gently enlarge the laptop layout on wider screens.
 html{
@@ -39,8 +96,8 @@ body{
 .markdown-content{
 	margin: auto;
 	// max-width: 35rem;
-	/*padding: 2em;*/
-    margin-left: 28%;
+	padding-top: .4em;
+    margin-left: 29%;
     margin-right: 29%;
 }
 
@@ -50,18 +107,16 @@ body{
 	padding: 0em;
     margin-left: 0em;
     margin-right: 0em;
-    border-bottom: .0625rem dotted black;
+    border-bottom: $border-dot-pitch dotted black;
     padding: .3125rem;
 }
 
 .main-template{
-	// margin: auto;
-	max-width: 50%;
-	margin-left: 28.5%;
-	margin-right: 31%;
-	padding: 1.3125rem;
-	// margin-top: 36px;
-    margin-top: 2.25rem;
+    box-sizing: border-box;
+    width: $site-width;
+    margin-left: $site-left;
+    margin-top: $site-top;
+    padding: 0 1.3125rem 1.3125rem;
 }
 
 .main-template .markdown-content p{
@@ -112,15 +167,16 @@ li .markdown-content{
 
 
 .menu{
+	font-size: $menu-size;
 	width: 100%;
 	display: inline-block;
-	margin-bottom: 2.6em;
+	margin-bottom: $menu-content-gap;
 	// max-height: 2em;
 	// overflow: hidden;
 }
 
 .menu a{
-	margin-right: 1.6875rem;
+	margin-right: $menu-size * 1.6875;
 	color: #505050;
 	display: inline-block;
 }
@@ -129,21 +185,22 @@ li .markdown-content{
 }
 
 .gh-logo{
-    background-size: 1.375rem 1.375rem;
+    vertical-align: text-bottom;
+    background-size: ($menu-size * 1.375) ($menu-size * 1.375);
     margin: 0px;
-    width: 1.375rem;
-    height: 1.375rem;
+    width: $menu-size * 1.375;
+    height: $menu-size * 1.375;
   	content: url(#{$imgpath}/github.svg);
 }
 
 .menu-title{
 	font-weight: 700;
-	font-size: 1.5rem;
+	font-size: 1.5em;
 }
 
 .menu-sub{
 	font-weight: 400;
-	font-size: 1.125rem;
+	font-size: 1.125em;
 }
 
 .menu-sel{
@@ -181,7 +238,7 @@ ul{
     padding: 0px;
     width: 100%;
     margin: auto;
-    padding-top: 2em;
+    padding-top: $list-top-padding;
 }
 
 li{
@@ -220,9 +277,10 @@ li.post-max{
 
 /* min post card styling */
 .post{ 
-    border-bottom: .05em dotted black;
+    font-size: $list-content-size;
+    border-bottom: $border-dot-pitch dotted black;
     margin-bottom: .625rem;
-    padding: .625rem;
+    padding: .625rem $list-inset-padding;
 }
 
 .post-min{
@@ -323,4 +381,16 @@ dt {
 
 dd {
   margin-bottom: .5em;
+}
+
+.home-page .markdown-content{
+    font-size: $home-content-size;
+    padding: .3125em $content-inset-padding;
+    padding-bottom: $content-bottom-padding;
+
+    h3, h4, p { margin: 0; }
+    h3 { margin-bottom: $home-heading-gap; }
+    h4 { margin-bottom: $home-blurb-gap; }
+    p + p { margin-top: $home-date-gap; }
+    p:last-child { margin-bottom: 0; }
 }
