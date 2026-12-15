@@ -6,7 +6,7 @@ const posts = [
     {
         "name": "Portaudio_Wrapper.mdx",
         "title": "Portaudio Wrapper",
-        "linkmode": "title",
+        "linkmode": "card",
         "min": true,
         "route": "/projects/Portaudio_Wrapper",
         "timecode": 0
@@ -14,7 +14,7 @@ const posts = [
     {
         "name": "soundlib.mdx",
         "title": "sound-lib",
-        "linkmode": "title",
+        "linkmode": "card",
         "date": "2019-04-04",
         "description": "audio library",
         "index": 1,

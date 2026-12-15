@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, cpSync } from 'node:fs';
+import { writeFileSync, cpSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { compile } from 'sass';
 import { nodeResolve } from '@rollup/plugin-node-resolve';
@@ -30,9 +30,7 @@ export default (args) => {
             name: 'prebuild',
             async buildStart() {
                 await prebuildSite();
-                mkdirSync('dist', { recursive: true });
                 cpSync('src/img', 'dist/img', { recursive: true });
-
                 const css = compile('src/css/global.scss');
                 writeFileSync('dist/styles.css', css.css);
                 for (const file of css.loadedUrls) this.addWatchFile(fileURLToPath(file));

@@ -9708,14 +9708,14 @@ delegateEvents(["click"]);
 const posts = [{
   "name": "Portaudio_Wrapper.mdx",
   "title": "Portaudio Wrapper",
-  "linkmode": "title",
+  "linkmode": "card",
   "min": true,
   "route": "/projects/Portaudio_Wrapper",
   "timecode": 0
 }, {
   "name": "soundlib.mdx",
   "title": "sound-lib",
-  "linkmode": "title",
+  "linkmode": "card",
   "date": "2019-04-04",
   "description": "audio library",
   "index": 1,
@@ -9732,6 +9732,10 @@ function f(props) {
   });
 }
 
+/*
+@pragma
+linkmode: card
+*/
 function _createMdxContent$1(props) {
   const _components = {
     a: "a",
@@ -9751,7 +9755,7 @@ function _createMdxContent$1(props) {
   };
   return jsx(_components.div, {
     class: "markdown-content",
-    children: [jsx(_components.h1, {
+    children: ["\n", jsx(_components.h1, {
       children: "PortAudio Wrapper"
     }), "\n", jsx(_components.p, {
       children: "C++ wrapper for PortAudio"
@@ -10013,6 +10017,7 @@ function MDXContent$1(props = {}) {
 @pragma
 
 title: sound-lib
+linkmode: card
 date: 2019-04-04
 description: audio library
 index: 1

@@ -1,7 +1,9 @@
 $imgpath: "./img";
 // $bkcolor: #fff;
 $bkcolor: #dddddd;
-$pre-bkcolor: #f9f9f9;
+// $bkcolor: #3367D1;
+$pre-bkcolor: #cccccc;
+// $pre-bkcolor: #f9f9f9;
 // $bkcolor: #fafafa;
 
 // Whole menu/content column.
@@ -368,6 +370,15 @@ li.post-max{
 
 .post-card{
     display: block;
+}
+
+.post-card:hover{
+    text-decoration: none;
+}
+
+.post-card:hover .heading,
+.post-card:hover .desc{
+    text-decoration: underline;
 }
 
 .post-toggle{

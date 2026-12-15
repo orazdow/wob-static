@@ -138,7 +138,7 @@ li .markdown-content {
 }
 
 .markdown-content pre {
-  background-color: #f9f9f9;
+  background-color: #cccccc;
   padding: 1rem;
   white-space: pre-wrap;
 }
@@ -295,6 +295,15 @@ li.post-max {
   display: block;
 }
 
+.post-card:hover {
+  text-decoration: none;
+}
+
+.post-card:hover .heading,
+.post-card:hover .desc {
+  text-decoration: underline;
+}
+
 .post-toggle {
   border: 0;
   padding: 0;
@@ -323,7 +332,7 @@ code, pre {
 code {
   padding: 0.25em 0.5em;
   font-size: 85%;
-  background-color: #f9f9f9;
+  background-color: #cccccc;
 }
 
 pre {

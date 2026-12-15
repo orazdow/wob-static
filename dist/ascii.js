@@ -270,8 +270,7 @@ const vertices = [
 ];
 const elements = [[0,1,2,3], [4,5,6,7], [0,4], [1,5], [2,6], [3,7]];
 
-let rotation = mat_mul_4(create_rot(0,0,.016), create_rot(.018,0,0));
-rotation = transpose(mat_mul_4(rotation, create_rot(0,.008,0)));
+let rotation = create_rot(-.018, -.008, -.016);
 
 const disp = document.querySelector('#disp');
 const disp2 = document.querySelector('#disp2');
